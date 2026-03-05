@@ -1,0 +1,33 @@
+set a = 34;
+set b = 35;
+set c = 0;
+
+
+print "note: \"exit\" to exit\n";
+
+ala(1){
+    print "enter op: ";
+    input c;
+
+    if(c == "+"){
+        c = a + b;
+    } else if(c == "-"){
+        c = a - b;
+    } else if (c == "*"){
+        c = a * b;
+    } else if(c == "/"){
+        if(b == 0){
+            print "cannot divide by 0\n";
+            continue;
+        } else {
+            c = a / b;
+        }
+    } else if(c == "exit"){
+        print "exiting...\n";
+        break;
+    } else {
+        c = "unknown operator\n";
+        continue;
+    }
+    print c, "\n";
+}

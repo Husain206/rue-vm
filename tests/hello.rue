@@ -1,0 +1,2 @@
+set program = "hello world";
+print program;
